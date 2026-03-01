@@ -2,7 +2,7 @@
   "name": "portfolio",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://Satwik2529.github.io/portfolio",
+  "homepage": "https://pavitrachoudary.github.io/portfolio",
   "dependencies": {
     "gh-pages": "^6.3.0",
     "react": "^18.3.1",
@@ -17,4 +17,3 @@
     "deploy": "gh-pages -d build"
   }
 }
-  
